@@ -17,16 +17,16 @@ The main objectives for this week are:
 First, I adjusted the BIOS settings (UEFI, Secure Boot) and created a bootable USB drive. I compressed a partition in Windows and installed Ubuntu 20.04.
 
 **GRUB Boot Menu:**
-![GRUB Boot Menu](grub.png)
+![GRUB Boot Menu](imgs/grub.png)
 
 **Ubuntu Desktop:**
-![Ubuntu Desktop](desktop.png)
+![Ubuntu Desktop](imgs/desktop.png)
 
 ### 2.2 VSCode and C++ Environment
 I installed VS Code in Ubuntu and installed the official Microsoft C/C++ extension. Then, I wrote a simple C++ program.
 
 **C++ Extension in VS Code:**
-![C++ Extension](c++.png)
+![C++ Extension](imgs/c++.png)
 
 **C++ Source Code (`hello.cpp`):**
 ```cpp
@@ -39,4 +39,4 @@ int main() {
 ```
 
 **Running Hello World Output:**
-![Hello World Output](hello.png)
+![Hello World Output](imgs/hello.png)
