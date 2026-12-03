@@ -4,6 +4,9 @@
 **Team:** Team 1
 **Date:** December 2, 2026
 
+**github repository location**
+https://github.com/X20250049/week1
+
 ## 1. Lab Tasks
 The main objectives for this week are:
 1. Install a dual-boot system (Windows 11 + Ubuntu 20.04).
